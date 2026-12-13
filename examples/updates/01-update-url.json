@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "registry_version": 2,
+  "base_registry_version": 1,
+  "resources": [
+    {
+      "id": "r-f9d0f4b6c8e34b15",
+      "url": "https://www.nalog.gov.ru/rn52/"
+    }
+  ],
+  "deleted_ids": []
+}

@@ -1,0 +1,1448 @@
+{
+  "schema_version": 1,
+  "registry_version": 1,
+  "categories": [
+    {
+      "id": "gosuslugi",
+      "name": "Госуслуги"
+    },
+    {
+      "id": "banki",
+      "name": "Банки"
+    },
+    {
+      "id": "svyaz",
+      "name": "Связь"
+    },
+    {
+      "id": "zhkh",
+      "name": "ЖКХ"
+    },
+    {
+      "id": "marketplejsy",
+      "name": "Маркетплейсы"
+    },
+    {
+      "id": "fingram",
+      "name": "Финграм"
+    },
+    {
+      "id": "investicii",
+      "name": "Инвестиции"
+    },
+    {
+      "id": "obrazovanie",
+      "name": "Образование"
+    },
+    {
+      "id": "pravovaya-pomoshh",
+      "name": "Правовая помощь"
+    },
+    {
+      "id": "strahovanie",
+      "name": "Страхование"
+    },
+    {
+      "id": "municipalnye-obrazovaniya",
+      "name": "Муниципальные образования"
+    }
+  ],
+  "resources": [
+    {
+      "id": "r-a590c0cfee584fbd",
+      "name": "Социальный фонд России",
+      "url": "https://sfr.gov.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/crf.png"
+    },
+    {
+      "id": "r-60ea8b0498f26e6c",
+      "name": "Банк России",
+      "url": "https://cbr.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/CB.png"
+    },
+    {
+      "id": "r-536ac8c7ac7bfb29",
+      "name": "Правительство Нижегородской области",
+      "url": "https://nobl.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/PNO-1.png"
+    },
+    {
+      "id": "r-f9d0f4b6c8e34b15",
+      "name": "Федеральная налоговая служба",
+      "url": "https://www.nalog.gov.ru/rn52/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/fns-1.png"
+    },
+    {
+      "id": "r-8b0c37de588fc25f",
+      "name": "Совет муниципальных образований Нижегородской области",
+      "url": "https://sovmunno.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/sovet.png"
+    },
+    {
+      "id": "r-6d8cad763095bd0f",
+      "name": "Портал Вам решать",
+      "url": "https://vam.golosza.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/vr.png"
+    },
+    {
+      "id": "r-599bca1689743504",
+      "name": "Портал Объясняем.рф",
+      "url": "https://xn--90aivcdt6dxbc.xn--p1ai/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/orf.png"
+    },
+    {
+      "id": "r-830a985e5d164756",
+      "name": "Правительство РФ",
+      "url": "http://government.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/prav.png"
+    },
+    {
+      "id": "r-332c0feb8d55214e",
+      "name": "Министерство финансов РФ",
+      "url": "https://minfin.gov.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/minfin-1024x572.jpg"
+    },
+    {
+      "id": "r-86b8c86e651242a3",
+      "name": "Министерство финансов Нижегородской области",
+      "url": "https://mf.nobl.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/minfinno-1024x1024.png"
+    },
+    {
+      "id": "r-e3030beb03e57a82",
+      "name": "Министерство труда РФ",
+      "url": "https://mintrud.gov.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/mintrud.jpg"
+    },
+    {
+      "id": "r-ec8ca45905bbd33d",
+      "name": "Министерство социальной политики Нижегородской области",
+      "url": "https://minsocium.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/PNO.png"
+    },
+    {
+      "id": "r-35295125fa46886b",
+      "name": "Роспотребнадзор РФ",
+      "url": "https://www.rospotrebnadzor.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/Rospot.jpg"
+    },
+    {
+      "id": "r-2da44e10ddfd0c4e",
+      "name": "Роспотребнадзор Нижегородской области",
+      "url": "https://52.rospotrebnadzor.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/Rospotno.jpg"
+    },
+    {
+      "id": "r-dd485771acde7847",
+      "name": "ФФОМС РФ",
+      "url": "https://www.ffoms.gov.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/ffoms-1.png"
+    },
+    {
+      "id": "r-3f448effe3525a21",
+      "name": "ФФОМС НО",
+      "url": "https://tfoms52.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/ffoms.png"
+    },
+    {
+      "id": "r-8b715a22038448d5",
+      "name": "Работа России",
+      "url": "https://trudvsem.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/rab.jpg"
+    },
+    {
+      "id": "r-76276ff82df0168a",
+      "name": "Минцифры РФ",
+      "url": "https://digital.gov.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/mincif.png"
+    },
+    {
+      "id": "r-cd5020a06b223e34",
+      "name": "Минцифры Нижегородской области",
+      "url": "https://digital.nobl.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/mno-1024x427.png"
+    },
+    {
+      "id": "r-8c97e752fefed311",
+      "name": "Сайт Президента РФ",
+      "url": "http://www.kremlin.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/vvp.png"
+    },
+    {
+      "id": "r-9745e662ed68f166",
+      "name": "Прокуратура РФ",
+      "url": "https://epp.genproc.gov.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/proc.png"
+    },
+    {
+      "id": "r-0b64d3c3410a32d1",
+      "name": "Портал Госусуги",
+      "url": "https://gosuslugi.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/gosuslugi.png"
+    },
+    {
+      "id": "r-6359c39c4024b8b4",
+      "name": "Портал Госуслуг Нижегородской области",
+      "url": "https://gu.nnov.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/gosuslugino.png"
+    },
+    {
+      "id": "r-7a8327c1ce0c7ff3",
+      "name": "Личный кабинет налогоплательщика (физическое лицо)",
+      "url": "https://lkfl2.nalog.ru/lkfl/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/lkn.png"
+    },
+    {
+      "id": "r-059b4e1599a99799",
+      "name": "Личный кабинет налогоплательщика (юридическое лицо)",
+      "url": "https://lkip2.nalog.ru/lk#/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/fns.png"
+    },
+    {
+      "id": "r-e6c5aa947c137126",
+      "name": "Портал МФЦ Нижегородской области",
+      "url": "https://umfc-no.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/mfcno.png"
+    },
+    {
+      "id": "r-4904d2d102bd7adc",
+      "name": "Сайт Почты России",
+      "url": "https://pochta.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/pr.png"
+    },
+    {
+      "id": "r-fea6668063d42122",
+      "name": "Портал \"МойБизнес52\"",
+      "url": "https://xn--52-9kcqjffxnf3b.xn--p1ai/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/mb.png"
+    },
+    {
+      "id": "r-60b1aeb5fd373139",
+      "name": "Карта жителя",
+      "url": "https://nn-card.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/kz.png"
+    },
+    {
+      "id": "r-2335cff27b930483",
+      "name": "Прокуратура НО",
+      "url": "https://epp.genproc.gov.ru/web/proc_52",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/PKO.jpg"
+    },
+    {
+      "id": "r-4366d9cf0765237c",
+      "name": "Роструд",
+      "url": "https://rostrud.gov.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/rost.png"
+    },
+    {
+      "id": "r-44e9cc19f69ba408",
+      "name": "Росреестр",
+      "url": "https://rosreestr.gov.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/ros-1-1024x415.jpg"
+    },
+    {
+      "id": "r-b41b9668e16e6928",
+      "name": "Национальная система пространственных данных",
+      "url": "https://nspd.gov.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/nspd.jpg"
+    },
+    {
+      "id": "r-6f5e74f8f8cae8d6",
+      "name": "Сбер",
+      "url": "https://online.sberbank.ru/CSAFront/index.do",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/sber.webp"
+    },
+    {
+      "id": "r-f92e18f2c200f8e4",
+      "name": "Россельхозбанк",
+      "url": "https://online.rshb.ru/cas-auth/index?forceAuth=true",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/ros-1.webp"
+    },
+    {
+      "id": "r-798d0c58f4f3c1b1",
+      "name": "ВТБ",
+      "url": "https://online.vtb.ru/login",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/vtb-376x376-1.png"
+    },
+    {
+      "id": "r-997efd5e99d564a8",
+      "name": "Газпромбанк",
+      "url": "https://gazprombank.ru/",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/gazprom.webp"
+    },
+    {
+      "id": "r-6cf6015882a2a1c3",
+      "name": "Альфа банк",
+      "url": "https://alfabank.ru/",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/Alfa-1024x1024.png"
+    },
+    {
+      "id": "r-157e9e43788f0327",
+      "name": "Т-Банк",
+      "url": "https://tbank.ru/",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/T-bank-1024x402.png"
+    },
+    {
+      "id": "r-f859590688cc5df1",
+      "name": "Промсвязьбанк",
+      "url": "https://psbank.ru/",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/PSB-1024x727.png"
+    },
+    {
+      "id": "r-54e7aac4de8ebe20",
+      "name": "Совкомбанк",
+      "url": "https://sovcombank.ru/",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/Sovkom-1024x241.png"
+    },
+    {
+      "id": "r-9b84abc6a189497d",
+      "name": "Ак Барс Банк",
+      "url": "https://akbars.ru/",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/ABB-1024x875.png"
+    },
+    {
+      "id": "r-b64a9e128dac78ca",
+      "name": "НБД Банк",
+      "url": "http://nbdbank.ru/",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/NBD.png"
+    },
+    {
+      "id": "r-dfe959a0a621e852",
+      "name": "АО ЮниКредит Банк",
+      "url": "https://unicreditbank.ru/",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/UKB.jpg"
+    },
+    {
+      "id": "r-f12320b30c437277",
+      "name": "ПАО Московский Кредитный Банк",
+      "url": "https://mkb.ru/",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/MKB-1024x332.png"
+    },
+    {
+      "id": "r-f6bb7f11f11dcb5a",
+      "name": "АО Райффайзенбанк",
+      "url": "https://raiffeisen.ru/",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/Raif.png"
+    },
+    {
+      "id": "r-804bbacf8c9ad631",
+      "name": "ПАО КБ Центр-инвест",
+      "url": "https://centrinvest.ru/",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/CI.png"
+    },
+    {
+      "id": "r-5dd01bef640a5818",
+      "name": "ООО ОЗОН Банк",
+      "url": "https://finance.ozon.ru/",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/ozon_bank.png"
+    },
+    {
+      "id": "r-b0d8dcaf43774cad",
+      "name": "Вайлдберриз Банк",
+      "url": "https://wb-bank.ru/",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/WBB-1024x568.png"
+    },
+    {
+      "id": "r-13ed9871dbfecc48",
+      "name": "Ростелеком",
+      "url": "https://nnovgorod.rt.ru/",
+      "categories": [
+        "svyaz"
+      ],
+      "icon": "assets/resources/ros3.png"
+    },
+    {
+      "id": "r-763b6e21339daf34",
+      "name": "МТС",
+      "url": "https://nnov.mts.ru/personal",
+      "categories": [
+        "svyaz"
+      ],
+      "icon": "assets/resources/mtc-1024x1024.png"
+    },
+    {
+      "id": "r-3a95ad8fc02f4f41",
+      "name": "Мегафон",
+      "url": "https://nn.megafon.ru/",
+      "categories": [
+        "svyaz"
+      ],
+      "icon": "assets/resources/mega.png"
+    },
+    {
+      "id": "r-48291ac3e62f7cdd",
+      "name": "Билайн",
+      "url": "https://nizhegorodskaya-obl.beeline.ru/customers/products/",
+      "categories": [
+        "svyaz"
+      ],
+      "icon": "assets/resources/bi.png"
+    },
+    {
+      "id": "r-fe1f68fa90027966",
+      "name": "Теле2",
+      "url": "https://nnov.t2.ru/",
+      "categories": [
+        "svyaz"
+      ],
+      "icon": "assets/resources/tele2.jpg"
+    },
+    {
+      "id": "r-d1bde8ac6b829dc9",
+      "name": "Сайт программы устранения цифрового неравенства (Ростелеком)",
+      "url": "https://company.rt.ru/projects/uus/",
+      "categories": [
+        "svyaz"
+      ],
+      "icon": "assets/resources/ROS2.png"
+    },
+    {
+      "id": "r-8f41c7666c839818",
+      "name": "ТНС Энерго НН (Передать показания)",
+      "url": "https://nn.tns-e.ru/population/send-and-pay/?from=main-menu",
+      "categories": [
+        "zhkh"
+      ],
+      "icon": "assets/resources/tns.png"
+    },
+    {
+      "id": "r-c8a09f3949d91f3c",
+      "name": "МУП Тепловые сети Городец",
+      "url": "http://mupts-grd.ru/",
+      "categories": [
+        "zhkh"
+      ],
+      "icon": "assets/resources/myp-1024x696.jpg"
+    },
+    {
+      "id": "r-e445dff3f1cc03dd",
+      "name": "Газпром межрегионгаз (Передать показания)",
+      "url": "https://gas-nn.ru/",
+      "categories": [
+        "zhkh"
+      ],
+      "icon": "assets/resources/gaz-1024x574.jpg"
+    },
+    {
+      "id": "r-54b2e3e275ef6b1c",
+      "name": "Госуслуги Дом",
+      "url": "https://portal.dom.gosuslugi.ru/",
+      "categories": [
+        "zhkh"
+      ],
+      "icon": "assets/resources/gos-1024x651.jpg"
+    },
+    {
+      "id": "r-6bc7238fac2c40b1",
+      "name": "КВЦ (Передать показания)",
+      "url": "https://send.kvc-nn.ru/",
+      "categories": [
+        "zhkh"
+      ],
+      "icon": "assets/resources/kvc.jpg"
+    },
+    {
+      "id": "r-8c11bca3309f115d",
+      "name": "Центр СБК",
+      "url": "https://bcnn.ru/cntr_readings",
+      "categories": [
+        "zhkh"
+      ],
+      "icon": "assets/resources/sbk.jpg"
+    },
+    {
+      "id": "r-90685c60271ee04b",
+      "name": "ООО Бор Теплогаз",
+      "url": "http://btg.heat52.ru/",
+      "categories": [
+        "zhkh"
+      ],
+      "icon": "assets/resources/bor.png"
+    },
+    {
+      "id": "r-ad471d3147f2a0d7",
+      "name": "Мой ГАЗ",
+      "url": "https://xn--80afnfom.xn--80ahmohdapg.xn--80asehdb/",
+      "categories": [
+        "zhkh"
+      ],
+      "icon": "assets/resources/mygaz.jpg"
+    },
+    {
+      "id": "r-25732cb19febf98c",
+      "name": "Яндекс Маркет",
+      "url": "https://market.yandex.ru/",
+      "categories": [
+        "marketplejsy"
+      ],
+      "icon": "assets/resources/YANDEX.png"
+    },
+    {
+      "id": "r-4d9bcf604a702d30",
+      "name": "Озон",
+      "url": "https://ozon.ru/",
+      "categories": [
+        "marketplejsy"
+      ],
+      "icon": "assets/resources/ozon-1024x450.png"
+    },
+    {
+      "id": "r-50785330e85a2966",
+      "name": "Wildberries",
+      "url": "https://wildberries.ru/",
+      "categories": [
+        "marketplejsy"
+      ],
+      "icon": "assets/resources/vb-1024x568.png"
+    },
+    {
+      "id": "r-c182718b1084b296",
+      "name": "Портал Fincult.info",
+      "url": "https://fincult.info/",
+      "categories": [
+        "fingram"
+      ],
+      "icon": "assets/resources/fin.jpg"
+    },
+    {
+      "id": "r-0728be63c6c5a95f",
+      "name": "Портал Моифинансы.рф",
+      "url": "https://xn--80apaohbc3aw9e.xn--p1ai/",
+      "categories": [
+        "fingram"
+      ],
+      "icon": "assets/resources/mf.png"
+    },
+    {
+      "id": "r-d70dc9e05db59848",
+      "name": "Волонтёры финансового просвещения",
+      "url": "https://fincubator.ru/volunteer/",
+      "categories": [
+        "fingram"
+      ],
+      "icon": "assets/resources/finpros.png"
+    },
+    {
+      "id": "r-9f8f6f5d0f6eba53",
+      "name": "Портал Практичные финансы",
+      "url": "https://finclass.info/_wt/fingram_start",
+      "categories": [
+        "fingram"
+      ],
+      "icon": "assets/resources/BR.png"
+    },
+    {
+      "id": "r-94a7975f27230f54",
+      "name": "Привет! Акции по СБП и картам Мир",
+      "url": "https://vamprivet.ru/",
+      "categories": [
+        "fingram"
+      ],
+      "icon": "assets/resources/privet.png"
+    },
+    {
+      "id": "r-b2d630f3a935a9c5",
+      "name": "СБП",
+      "url": "https://sbp.nspk.ru/",
+      "categories": [
+        "fingram"
+      ],
+      "icon": "assets/resources/sbp-1024x648.png"
+    },
+    {
+      "id": "r-48a4a07dca3861c0",
+      "name": "Биометрия",
+      "url": "https://ebs.ru/",
+      "categories": [
+        "fingram"
+      ],
+      "icon": "assets/resources/bio.jpg"
+    },
+    {
+      "id": "r-b770048a57b8a771",
+      "name": "Портал Резидент столицы финансовой культуры",
+      "url": "https://fincult.nobl.ru/",
+      "categories": [
+        "fingram"
+      ],
+      "icon": "assets/resources/rfk.png"
+    },
+    {
+      "id": "r-91baf75733637a39",
+      "name": "Банки.ру",
+      "url": "https://banki.ru/",
+      "categories": [
+        "investicii"
+      ],
+      "icon": "assets/resources/banki.png"
+    },
+    {
+      "id": "r-e947cf98c663486f",
+      "name": "Фин Услуги",
+      "url": "https://finuslugi.ru/",
+      "categories": [
+        "investicii"
+      ],
+      "icon": "assets/resources/finy.png"
+    },
+    {
+      "id": "r-c4a2d76930f411b4",
+      "name": "Сравни.ру",
+      "url": "https://sravni.ru/",
+      "categories": [
+        "investicii"
+      ],
+      "icon": "assets/resources/sravni.png"
+    },
+    {
+      "id": "r-836186be78939ae3",
+      "name": "Госуслуги. Подать заявление в вуз",
+      "url": "https://gosuslugi.ru/vuzonline",
+      "categories": [
+        "obrazovanie"
+      ],
+      "icon": "assets/resources/gos-1-1024x651.jpg"
+    },
+    {
+      "id": "r-31d96627180e9f51",
+      "name": "Мининский университет",
+      "url": "https://mininuniver.ru/",
+      "categories": [
+        "obrazovanie"
+      ],
+      "icon": "assets/resources/min-1024x1024.png"
+    },
+    {
+      "id": "r-05a04ba2b33f1c4c",
+      "name": "РГИС (Электронный журнал)",
+      "url": "https://edu.gounn.ru/",
+      "categories": [
+        "obrazovanie"
+      ],
+      "icon": "assets/resources/nn.png"
+    },
+    {
+      "id": "r-a983abb8bc60fbc9",
+      "name": "Дневник.ру (Главная страница)",
+      "url": "https://dnevnik.ru/",
+      "categories": [
+        "obrazovanie"
+      ],
+      "icon": "assets/resources/dnevnik-886x1024.png"
+    },
+    {
+      "id": "r-7b98b5f54c984d8b",
+      "name": "Учи.ру (Главная страница)",
+      "url": "https://uchi.ru/",
+      "categories": [
+        "obrazovanie"
+      ],
+      "icon": "assets/resources/uchi-811x1024.jpg"
+    },
+    {
+      "id": "r-320d025f5367b664",
+      "name": "Яндекс Учебник",
+      "url": "https://education.yandex.ru/uchebnik/main",
+      "categories": [
+        "obrazovanie"
+      ],
+      "icon": "assets/resources/yandex-1.png"
+    },
+    {
+      "id": "r-14d393468fde8bfc",
+      "name": "Корпоративный университет Правительства НО",
+      "url": "https://kupnokreml.ru/",
+      "categories": [
+        "obrazovanie"
+      ],
+      "icon": "assets/resources/kupno-1024x1024.png"
+    },
+    {
+      "id": "r-a1c46f640fa6a19e",
+      "name": "Волжский государственный университет водного транспорта",
+      "url": "https://vsuwt.ru/",
+      "categories": [
+        "obrazovanie"
+      ],
+      "icon": "assets/resources/vguvt.png"
+    },
+    {
+      "id": "r-42c04f41e430efbd",
+      "name": "Платформа skysmart",
+      "url": "https://skysmart.ru/",
+      "categories": [
+        "obrazovanie"
+      ],
+      "icon": "assets/resources/skysmart.jpg"
+    },
+    {
+      "id": "r-c6b82a4ccb1ab654",
+      "name": "Образовательный портал РЕШУ ЕГЭ",
+      "url": "https://sdamgia.ru/",
+      "categories": [
+        "obrazovanie"
+      ],
+      "icon": "assets/resources/ege.jpg"
+    },
+    {
+      "id": "r-4e1decf53dd3bfee",
+      "name": "Библиотека цифрового образовательного контента",
+      "url": "https://xn--h1aafgkbnx.xn--p1ai/",
+      "categories": [
+        "obrazovanie"
+      ],
+      "icon": "assets/resources/bibl.jpg"
+    },
+    {
+      "id": "r-1355e2d6d7185fa7",
+      "name": "Моя школа",
+      "url": "https://www.gosuslugi.ru/myschool",
+      "categories": [
+        "obrazovanie"
+      ],
+      "icon": "assets/resources/myschool.jpg"
+    },
+    {
+      "id": "r-948c792962177155",
+      "name": "Вправе.рф",
+      "url": "https://xn--80adbm1cg.xn--p1ai/",
+      "categories": [
+        "pravovaya-pomoshh"
+      ],
+      "icon": "assets/resources/pravo-1024x576.jpg"
+    },
+    {
+      "id": "r-563e1c0219e2f051",
+      "name": "Палата адвокатов Нижегородской области",
+      "url": "https://apno.ru/",
+      "categories": [
+        "pravovaya-pomoshh"
+      ],
+      "icon": "assets/resources/adv.jpg"
+    },
+    {
+      "id": "r-86d38c0fe292612e",
+      "name": "ГКУ НО Государственное юридическое бюро по Нижегородской области",
+      "url": "https://gosurburo.nobl.ru/",
+      "categories": [
+        "pravovaya-pomoshh"
+      ],
+      "icon": "assets/resources/ur.png"
+    },
+    {
+      "id": "r-3d9dfb3881751ea2",
+      "name": "Бесплатная юридическая помощь (Главное управление Министерства юстиции РФ по Нижегородской области)",
+      "url": "https://to52.minjust.gov.ru/ru/activity/directions/98/",
+      "categories": [
+        "pravovaya-pomoshh"
+      ],
+      "icon": "assets/resources/pom.jpg"
+    },
+    {
+      "id": "r-33d664df00e2653f",
+      "name": "Альфастрахование",
+      "url": "https://alfastrah.ru/?utm_referrer=https%3A%2F%2Fgoogle.com%2F",
+      "categories": [
+        "strahovanie"
+      ],
+      "icon": "assets/resources/ALFA-1024x307.jpg"
+    },
+    {
+      "id": "r-b3b26b921059c53e",
+      "name": "Росгосстрах",
+      "url": "https://rgs.ru/",
+      "categories": [
+        "strahovanie"
+      ],
+      "icon": "assets/resources/ros-2.jpg"
+    },
+    {
+      "id": "r-b55f083862bb3d85",
+      "name": "РЕСО",
+      "url": "https://reso.ru/",
+      "categories": [
+        "strahovanie"
+      ],
+      "icon": "assets/resources/reso.png"
+    },
+    {
+      "id": "r-f86252fcd268ca45",
+      "name": "СберСтрахование",
+      "url": "https://sberbankins.ru/",
+      "categories": [
+        "strahovanie"
+      ],
+      "icon": "assets/resources/sbers.jpg"
+    },
+    {
+      "id": "r-400cc5665afbcd72",
+      "name": "СОГАЗ",
+      "url": "https://sogaz.ru/",
+      "categories": [
+        "strahovanie"
+      ],
+      "icon": "assets/resources/sogaz-1024x210.png"
+    },
+    {
+      "id": "r-89847aa700df0ce5",
+      "name": "ВСК",
+      "url": "https://vsk.ru/klientam",
+      "categories": [
+        "strahovanie"
+      ],
+      "icon": "assets/resources/vsk.png"
+    },
+    {
+      "id": "r-1776efa86e584d19",
+      "name": "Ингосстрах",
+      "url": "https://ingos.ru/",
+      "categories": [
+        "strahovanie"
+      ],
+      "icon": "assets/resources/ingo-1024x112.png"
+    },
+    {
+      "id": "r-d19bb68f7878797d",
+      "name": "Согласие",
+      "url": "https://soglasie.ru/",
+      "categories": [
+        "strahovanie"
+      ],
+      "icon": "assets/resources/sog-1024x305.png"
+    },
+    {
+      "id": "r-225bd9c5b25fc005",
+      "name": "МАКС",
+      "url": "https://makc.ru/",
+      "categories": [
+        "strahovanie"
+      ],
+      "icon": "assets/resources/maks.png"
+    },
+    {
+      "id": "r-ae3834530025b12a",
+      "name": "Т-страхование (Т-банк)",
+      "url": "https://tinsurance.ru/",
+      "categories": [
+        "strahovanie"
+      ],
+      "icon": "assets/resources/tstrahs.png"
+    },
+    {
+      "id": "r-e4fe4f6e582161c7",
+      "name": "Югория",
+      "url": "https://ugsk.ru/",
+      "categories": [
+        "strahovanie"
+      ],
+      "icon": "assets/resources/ugo.jpg"
+    },
+    {
+      "id": "r-c558baa67abad06a",
+      "name": "Ардатовский муниципальный округ",
+      "url": "https://ardatov.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/1.png"
+    },
+    {
+      "id": "r-629ed1c487afc822",
+      "name": "Городской округ город Арзамас",
+      "url": "https://arzamas.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/2-819x1024.png"
+    },
+    {
+      "id": "r-51cd0807be7ba437",
+      "name": "Балахнинский муниципальный округ",
+      "url": "https://balakhna.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/3.png"
+    },
+    {
+      "id": "r-9bde220f7562fa86",
+      "name": "Богородский муниципальный округ",
+      "url": "https://bogorodsk.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/4-822x1024.png"
+    },
+    {
+      "id": "r-1a2fd22434e451ab",
+      "name": "Большеболдинский муниципальный округ",
+      "url": "https://bboldino.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/5-832x1024.png"
+    },
+    {
+      "id": "r-aa0591a4231b321e",
+      "name": "Большемурашкинский муниципальный округ",
+      "url": "https://admbmur.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/6-821x1024.png"
+    },
+    {
+      "id": "r-31c66320d80633ca",
+      "name": "Муниципальный округ город Бор",
+      "url": "https://bor.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/7.png"
+    },
+    {
+      "id": "r-738ba2890d23e2ee",
+      "name": "Бутурлинский муниципальный округ",
+      "url": "https://buturlino.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/8.png"
+    },
+    {
+      "id": "r-cd77c63de63fe42f",
+      "name": "Вадский муниципальный округ",
+      "url": "https://vad.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/9-819x1024.png"
+    },
+    {
+      "id": "r-a0c4a6699b19f5f2",
+      "name": "Варнавинский муниципальный округ",
+      "url": "https://varnavino.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/10.png"
+    },
+    {
+      "id": "r-3bdf9b8f447893e8",
+      "name": "Вачский муниципальный округ",
+      "url": "https://vacha.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/11-812x1024.png"
+    },
+    {
+      "id": "r-6801e1297d0994d3",
+      "name": "Ветлужский муниципальный округ",
+      "url": "https://vetluga.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/12.png"
+    },
+    {
+      "id": "r-99d36e6dc5aa56f2",
+      "name": "Вознесенский муниципальный округ",
+      "url": "https://voznesenskoe.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/13-830x1024.jpg"
+    },
+    {
+      "id": "r-1ef5509579dfa40f",
+      "name": "Володарский муниципальный округ",
+      "url": "https://volodarsk.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/14-820x1024.png"
+    },
+    {
+      "id": "r-97ab923b581233e5",
+      "name": "Муниципальный округ Воротынский",
+      "url": "https://vorotynets.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/15-607x1024.png"
+    },
+    {
+      "id": "r-ab42d82c85b04c51",
+      "name": "Воскресенский муниципальный округ",
+      "url": "https://voskresenskoe.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/16.png"
+    },
+    {
+      "id": "r-7bfacca7068f6166",
+      "name": "Городской округ город Выкса",
+      "url": "https://wyksa.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/17.jpg"
+    },
+    {
+      "id": "r-423d7dbd5f29acf4",
+      "name": "Гагинский муниципальный округ",
+      "url": "https://gagino.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/18-687x1024.jpg"
+    },
+    {
+      "id": "r-4e7ce078f174f2fc",
+      "name": "Городецкий муниципальный округ",
+      "url": "https://gorodets.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/19.jpg"
+    },
+    {
+      "id": "r-5b76f008790e6715",
+      "name": "Дальнеконстантиновский муниципальный округ",
+      "url": "https://adm-dk.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/20.png"
+    },
+    {
+      "id": "r-aa388c7d88c173e0",
+      "name": "Городской округ город Дзержинск",
+      "url": "https://admdzr.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/21.png"
+    },
+    {
+      "id": "r-b8e492ba08198379",
+      "name": "Дивеевский муниципальный округ",
+      "url": "https://diveevo.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/22-831x1024.jpg"
+    },
+    {
+      "id": "r-e407b52e1a21565f",
+      "name": "Княгининский муниципальный округ",
+      "url": "https://knyaginino.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/23-820x1024.jpg"
+    },
+    {
+      "id": "r-43f1a4d601b8e03d",
+      "name": "Ковернинский муниципальный округ",
+      "url": "https://kovernino.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/24.jpg"
+    },
+    {
+      "id": "r-2075cf388964c571",
+      "name": "Краснооктябрьский муниципальный округ",
+      "url": "https://krokt.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/25.png"
+    },
+    {
+      "id": "r-156e5f69f3199563",
+      "name": "Краснобаковский муниципальный округ",
+      "url": "https://krbaki.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/26.png"
+    },
+    {
+      "id": "r-9726a1d6b7f87767",
+      "name": "Городской округ город Кулебаки",
+      "url": "https://kulebaki.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/27.jpg"
+    },
+    {
+      "id": "r-b48d79034ed3b077",
+      "name": "Лукояновский муниципальный округ",
+      "url": "https://lukoyanov.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/28-750x1024.jpg"
+    },
+    {
+      "id": "r-e4fc08ca3e5a5635",
+      "name": "Лысковский муниципальный округ",
+      "url": "https://lsk.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/29-822x1024.jpg"
+    },
+    {
+      "id": "r-0dd49b5d3fd09654",
+      "name": "Муниципальный округ Навашинский",
+      "url": "https://navashino.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/30-820x1024.jpg"
+    },
+    {
+      "id": "r-4ff45cd55c77fb81",
+      "name": "Павловский муниципальный округ",
+      "url": "https://pavlovo.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/31.png"
+    },
+    {
+      "id": "r-46e58d7c2009facc",
+      "name": "Муниципальный округ город Первомайск",
+      "url": "https://1maysk.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/32.png"
+    },
+    {
+      "id": "r-b4a1aa2de65191e4",
+      "name": "Муниципальный округ Перевозский",
+      "url": "https://perevoz.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/33-820x1024.png"
+    },
+    {
+      "id": "r-cb1656312c6fc3d2",
+      "name": "Пильнинский муниципальный округ",
+      "url": "https://pilna.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/34.png"
+    },
+    {
+      "id": "r-50d69186b015076d",
+      "name": "Починковский муниципальный округ",
+      "url": "https://pochinki.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/35-820x1024.jpg"
+    },
+    {
+      "id": "r-623fc2a9a664c988",
+      "name": "Городской округ город Саров",
+      "url": "https://adm-sarov.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/36.png"
+    },
+    {
+      "id": "r-2de3067b1da6a271",
+      "name": "Муниципальный округ Семеновский",
+      "url": "https://semenov.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/37.png"
+    },
+    {
+      "id": "r-a209a6cf65d47029",
+      "name": "Сергачский муниципальный округ",
+      "url": "https://sergach.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/38-819x1024.png"
+    },
+    {
+      "id": "r-05f6ba67ce722c4d",
+      "name": "Сеченовский муниципальный округ",
+      "url": "https://sechenovo.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/39-611x1024.jpg"
+    },
+    {
+      "id": "r-8dd7b5efd079bf49",
+      "name": "Муниципальный округ Сокольский",
+      "url": "https://sokolskoe.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/40.png"
+    },
+    {
+      "id": "r-3fae2a116e47f904",
+      "name": "Сосновский муниципальный округ",
+      "url": "https://sosnovskoe.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/41.png"
+    },
+    {
+      "id": "r-f92f19a74cf84a8e",
+      "name": "Спасский муниципальный округ",
+      "url": "https://spasskoe.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/42.png"
+    },
+    {
+      "id": "r-43360dfbe05b19e6",
+      "name": "Тонкинский муниципальный округ",
+      "url": "https://tonkino.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/43.png"
+    },
+    {
+      "id": "r-d5c6148e50656c0d",
+      "name": "Тоншаевский муниципальный округ",
+      "url": "https://tonshaevo.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/44.jpg"
+    },
+    {
+      "id": "r-0f31df5384b139e9",
+      "name": "Уренский муниципальный округ",
+      "url": "https://uren.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/45.png"
+    },
+    {
+      "id": "r-d70183b8f8e1f9ef",
+      "name": "Муниципальный округ город Чкаловск",
+      "url": "https://chkalovsk.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/46-847x1024.png"
+    },
+    {
+      "id": "r-79fded3f2bf851c4",
+      "name": "Шарангский муниципальный округ",
+      "url": "https://sharanga.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/47-822x1024.png"
+    },
+    {
+      "id": "r-7f42e45ef09e2f60",
+      "name": "Шатковский муниципальный округ",
+      "url": "https://shatki.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/48.png"
+    },
+    {
+      "id": "r-2f31cd09bfe04b1f",
+      "name": "Муниципальный округ город Шахунья",
+      "url": "https://shahadm.nobl.ru/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/49.png"
+    },
+    {
+      "id": "r-736e09e6e3d55472",
+      "name": "Муниципальные образования Нижегородской области",
+      "url": "https://nobl.ru/mestnoe-samoupravlenie-nizhegorodskoj-oblasti/",
+      "categories": [
+        "municipalnye-obrazovaniya"
+      ],
+      "icon": "assets/resources/PNO-2.png"
+    },
+    {
+      "id": "r-b6212e889f93632f",
+      "name": "ВТБ",
+      "url": "https://vtb.ru/",
+      "categories": [
+        "banki"
+      ],
+      "icon": "assets/resources/vtb-1024x375.png"
+    }
+  ],
+  "deleted_ids": []
+}

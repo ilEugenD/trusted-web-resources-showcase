@@ -1,0 +1,10 @@
+import fs from 'node:fs/promises';
+const file='android/variables.gradle';
+let text=await fs.readFile(file,'utf8');
+text=text.replace(/minSdkVersion\s*=\s*\d+/,'minSdkVersion = 26');
+await fs.writeFile(file,text);
+const manifest='android/app/src/main/AndroidManifest.xml';
+let xml=await fs.readFile(manifest,'utf8');
+xml=xml.replace(/android:allowBackup="[^"]*"/,'android:allowBackup="false"');
+await fs.writeFile(manifest,xml);
+console.log('Android: minSdkVersion 26, резервное копирование данных отключено.');

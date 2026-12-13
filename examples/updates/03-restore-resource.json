@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "registry_version": 4,
+  "base_registry_version": 3,
+  "resources": [
+    {
+      "id": "r-a590c0cfee584fbd",
+      "name": "Социальный фонд России",
+      "url": "https://sfr.gov.ru/",
+      "categories": [
+        "gosuslugi"
+      ],
+      "icon": "assets/resources/crf.png"
+    }
+  ],
+  "deleted_ids": []
+}
