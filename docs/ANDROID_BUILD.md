@@ -7,8 +7,6 @@
 - JDK 21 для Gradle.
 - Android SDK Platform 36, Build-Tools, Platform-Tools.
 
-Нативный проект находится в android/. Зависимости зафиксированы в package-lock.json. Локальный путь SDK хранится в android/local.properties и задаётся Android Studio на компьютере сборки.
-
 ## Подготовка и проверки
 
 В корне проекта:
