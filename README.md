@@ -36,6 +36,5 @@ HTML, CSS, JavaScript, Capacitor 8, Vite, IndexedDB, JSZip.
 | android/ | Нативный Android-проект |
 | scripts/ | Инструменты сборки и проверки |
 | examples/updates/ | Примеры файлов реестра |
-| docs/ | Документация |
 | package.json, package-lock.json | Зависимости и команды проекта |
 | capacitor.config.json | Конфигурация приложения |
